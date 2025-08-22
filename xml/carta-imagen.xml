@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document>
+    <page width="612" height="792" top-margin="40" bot-margin="40" left-margin="40" right-margin="40">
+        <!-- Imagen de fondo centrada - solo la imagen sin textos ni datos -->
+        <field src="carta-bienvenida-final.png" font="image" position="center" top="0" left="0" width="612" height="792"/>
+        
+        <!-- Campo para el correo del estudiante en el recuadro -->
+        <field id="usuario_alumno" font="input" position="absolute" top="320" left="350" width="200" height="25"  border="1" />
+        <text font="normal" fontsize="10" color="#000000" position="absolute" top="325" left="355">@correoaiep.cl</text>
+    </page>
+</document>

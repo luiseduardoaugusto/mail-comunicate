@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document>
+    <page width="612" height="792" top-margin="40" bot-margin="40" left-margin="40" right-margin="40">
+        <!-- Imagen de fondo con patrón de cuadrícula -->
+        <field src="carta-bienvenida2x.png" font="image" position="absolute" top="0" left="0" width="612" height="792"/>
+        
+        <!-- Header con logo AIEP -->
+        <field src="logo-aiep.png" font="image" position="absolute" top="50" left="50" width="120" height="60"/>
+        
+        <!-- Título principal de bienvenida -->
+        <text font="bold" fontsize="18" color="#1a1b51" position="center" top="140">
+            Desde hoy comienza tu camino en la educación superior y queremos acompañarte en cada paso.
+        </text>
+        
+        <!-- Párrafo explicativo -->
+        <text font="normal" fontsize="10" color="#000000" position="justify" top="180" left="50" right="50">
+            La matrícula es el inicio de un proyecto personal y profesional. Programa Conéctate te guiará para aprovechar al máximo todo lo que AIEP tiene para ofrecerte.
+        </text>
+        
+        <!-- Icono de avión de papel -->
+        <field src="avion-papel.png" font="image" position="absolute" top="220" left="500" width="40" height="30"/>
+        
+        <!-- Sección: Lo primero que debes hacer -->
+        <text font="bold" fontsize="14" color="#ffffff" position="center" top="280" background="#1a1b51" padding="10">
+            Lo primero que debes hacer
+        </text>
+        
+        <!-- Card: Activa tu Intranet -->
+        <box top="320" left="50" right="50" background="#ffffff" border="1" border-color="#e0e0e0" padding="20">
+            <text font="bold" fontsize="12" color="#1a1b51" position="left" top="0">
+                Activa tu Intranet
+            </text>
+            <text font="normal" fontsize="9" color="#666666" position="left" top="25" left="0" right="0">
+                La Intranet es tu punto de partida en AIEP. Aquí encontrarás servicios, información clave, solicitudes y mucho más.
+            </text>
+            
+            <!-- Campos de entrada -->
+            <text font="normal" fontsize="9" color="#333333" position="left" top="60">
+                Correo AIEP:
+            </text>
+            <field id="correo_aiep" font="input" position="left" top="75" width="200" height="20"/>
+            
+            <text font="normal" fontsize="9" color="#333333" position="left" top="105">
+                Contraseña:
+            </text>
+            <field id="password" font="input" position="left" top="120" width="200" height="20" type="password"/>
+            
+            <!-- Nota informativa -->
+            <box top="150" left="0" right="0" background="#ffe6e6" padding="10">
+                <text font="normal" fontsize="8" color="#d63384" position="center">
+                    Tu cuenta estará lista dentro de 12 horas desde tu matrícula.
+                </text>
+            </box>
+            
+            <!-- Botón de acción -->
+            <button id="ingresa_intranet" text="Ingresa aquí" position="center" top="200" background="#1a1b51" color="#ffffff" padding="10"/>
+        </box>
+        
+        <!-- Sección: Mantente conectado -->
+        <text font="bold" fontsize="14" color="#1a1b51" position="center" top="420">
+            Mantente conectado
+        </text>
+        
+        <!-- Card: Correo AIEP -->
+        <box top="450" left="50" width="200" background="#ffffff" border="1" border-color="#e0e0e0" padding="15">
+            <field src="icono-correo.png" font="image" position="center" top="0" width="30" height="30"/>
+            <text font="bold" fontsize="11" color="#1a1b51" position="center" top="40">
+                Accede a tu correo AIEP
+            </text>
+            <text font="normal" fontsize="8" color="#666666" position="center" top="60" left="0" right="0">
+                Canal oficial de comunicación para información académica importante. Accesible desde la Intranet.
+            </text>
+        </box>
+        
+        <!-- Card: Aula Virtual -->
+        <box top="450" left="300" width="200" background="#ffffff" border="1" border-color="#e0e0e0" padding="15">
+            <field src="icono-laptop.png" font="image" position="center" top="0" width="30" height="30"/>
+            <text font="bold" fontsize="11" color="#1a1b51" position="center" top="40">
+                Aula Virtual
+            </text>
+            <text font="normal" fontsize="8" color="#666666" position="center" top="60" left="0" right="0">
+                www.aiepvirtual.cl
+            </text>
+            <text font="normal" fontsize="8" color="#666666" position="center" top="80" left="0" right="0">
+                Contiene tareas de cursos, recursos académicos y actividades. Usa tu usuario y contraseña de Intranet.
+            </text>
+            
+            <!-- Nota informativa -->
+            <box top="110" left="0" right="0" background="#ffe6e6" padding="8">
+                <text font="normal" fontsize="7" color="#d63384" position="center">
+                    Tu cuenta estará lista dentro de 24 horas desde tu matrícula.
+                </text>
+            </box>
+        </box>
+        
+        <!-- Enlace al tutorial -->
+        <text font="normal" fontsize="10" color="#1a1b51" position="center" top="580">
+            Mira este tutorial para avanzar →
+        </text>
+        
+        <!-- Sección: Cuando necesites apoyo -->
+        <text font="bold" fontsize="14" color="#1a1b51" position="center" top="610">
+            Cuando necesites apoyo
+        </text>
+        
+        <!-- Tres cards de apoyo -->
+        <box top="640" left="50" width="150" background="#ffffff" border="1" border-color="#e0e0e0" padding="15">
+            <field src="icono-correo.png" font="image" position="center" top="0" width="25" height="25"/>
+            <text font="bold" fontsize="10" color="#1a1b51" position="center" top="30">
+                Accede a tu correo AIEP
+            </text>
+        </box>
+        
+        <box top="640" left="230" width="150" background="#ffffff" border="1" border-color="#e0e0e0" padding="15">
+            <field src="icono-chat.png" font="image" position="center" top="0" width="25" height="25"/>
+            <text font="bold" fontsize="10" color="#1a1b51" position="center" top="30">
+                Habla con nosotros
+            </text>
+            <text font="normal" fontsize="7" color="#666666" position="center" top="50" left="0" right="0">
+                "Mis Solicitudes" en la Intranet para comunicarte con el equipo AIEP.
+            </text>
+        </box>
+        
+        <box top="640" left="410" width="150" background="#ffffff" border="1" border-color="#e0e0e0" padding="15">
+            <field src="icono-buscar.png" font="image" position="center" top="0" width="25" height="25"/>
+            <text font="bold" fontsize="10" color="#1a1b51" position="center" top="30">
+                Encuentra respuestas rápidas
+            </text>
+            <text font="normal" fontsize="7" color="#666666" position="center" top="50" left="0" right="0">
+                "Centro de respuestas" con información útil y soluciones inmediatas. Chatbot en Intranet disponible 24/7.
+            </text>
+        </box>
+        
+        <!-- Banner de llamada a la acción -->
+        <box top="720" left="50" right="50" background="#1a1b51" padding="15">
+            <text font="bold" fontsize="12" color="#ffffff" position="center">
+                Programa Conéctate es el punto de partida para esta nueva etapa. Activa tus accesos, conecta con tus herramientas y da el primer paso en el camino a tu título.
+            </text>
+        </box>
+        
+        <!-- Footer con logos -->
+        <field src="logo-aiep-footer.png" font="image" position="absolute" bottom="50" left="50" width="80" height="40"/>
+        
+        <!-- Logos de acreditación -->
+        <text font="normal" fontsize="8" color="#666666" position="absolute" bottom="60" left="200">
+            ACREDITADO 5 NIVEL AVANZADO
+        </text>
+        <field src="logo-m.png" font="image" position="absolute" bottom="50" left="350" width="30" height="30"/>
+        <text font="normal" fontsize="8" color="#666666" position="absolute" bottom="60" left="400">
+            JANECA AUDIT
+        </text>
+        <text font="normal" fontsize="7" color="#666666" position="absolute" bottom="70" left="400">
+            aneca.es
+        </text>
+        <text font="normal" fontsize="8" color="#666666" position="absolute" bottom="60" left="480">
+            Empresa B Certificada
+        </text>
+        <text font="normal" fontsize="8" color="#666666" position="absolute" bottom="60" left="520">
+            Red Campus Sustentable
+        </text>
+    </page>
+</document>

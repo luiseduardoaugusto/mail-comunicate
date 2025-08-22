@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x width="612" height="792" top-margin="40" bot-margin="40" left-margin="40" right-margin="40" fontsize="8" font-family="Helvetica">
+	<document>
+			<block id="logo_empresa">
+				<field width="200" height="100" src="new_logo_conectate.png" font="image" position="center"/>
+			</block>			
+			<br/>
+			<br/>
+			<text font="bold" fontsize="12" color="#1a1b51" position="left">Bienvenid@!</text>
+			<br/>
+			<br/>
+			<text position="justify">Desde hoy eres parte de una de las instituciones de Educación Superior Técnico Profesional más grandes del país. </text>
+			<text font="bold" position="justify">Te acompañaremos en este viaje</text>
+			<text position="justify">, para que puedas alcanzar tus objetivos.</text>
+			<br/>
+			<br/>
+			<text position="justify">Para apoyarte desde tu ingreso, hemos dispuesto el Programa </text><text font="bold" position="justify">Conéctate con AIEP</text>
+			<text position="justify">, cuyo objetivo es orientarte y entregarte toda la información necesaria para iniciar con éxito tus estudios.</text>
+			<br/><text position="justify"> Este programa contempla una serie de tareas y actividades iniciales, previas al comienzo de clases.</text>
+			<text font="bold" position="justify">Es muy importante que participes y las realices.</text><text position="justify">¡Comencemos!</text>
+			<br/>
+			<br/>
+		
+			<br/>
+			<text font="bold" position="justify">1. Ingresa a tu nuvea Intranet AIEP:</text><text position="justify"> Accede a la nueva plataforma https://intranetbeta.aiep.cl/ con los datos que te mostramos a continuación:</text>
+			<br/>			
+			<br/>
+			<table border="1" top-margin="10" columns="3" column-widths="1,4,1" right-margin="1" left-margin="1">
+				<row>
+					<cell border="0"></cell>
+					<cell border="1" padding="5"><text position="center">Tu dirección de correo AIEP: </text><field id="usuario_alumno"/><text>@correoaiep.cl</text> 
+					<br/><text position="center">Tu clave de acceso son los primeros seis dígitos de tu RUT.</text></cell>
+					<cell border="0"></cell>
+				</row>
+			</table>
+			<text position="justify">Intranet Beta es nuestra nueva plataforma para estudiantes, donde encontrarás toda tu información y servicios. Ten presente que tu cuenta AIEP se activará dentro de 24 horas desde el momento en que te matriculaste. </text>
+			<br/>
+			<br/>
+			<text font="bold" position="justify">2. Comienza a utilizar tu correo AIEP:</text><text font="bold" position="justify">¡Mentente informado!</text><text position="justify">Durante el periodo previo al inicio de clases, AIEP te enviará información relevante a tu correo institucional. Puedes acceder a tu casilla desde Intranet Beta, seleccionando la opción "Correo AIEP" en el menú superior.También podrás ver tus correos en www.outlook.com, ya que como estudiante cuentas con la suite Office 365.</text>
+			<br/>
+			<br/>
+			<text font="bold" position="justify">3. Realiza tus actividades de inducción Conéctate:</text><text position="justify"> Estas actividades </text><text font="bold" position="justify">son de carácter obligatorio </text>
+			<text position="justify">y te entregarán las herramientas para comenzar con éxito tu proceso formativo. ¡No dejes pasar el tiempo! Para acceder a ellas, ingresa a Intranet Beta y selecciona la opción “Aulas Virtuales” en el menú superior. </text>
+			<br/>
+			<br/>
+			<text font="bold" position="justify">4. Charlas de bienvenida, consejeros y talleres de acompañamiento: </text><text position="justify"> Antes del inicio de clases realizaremos distintas </text><text font="bold" position="justify">charlas informativas, talleres y actividades. </text>
+			<text position="justify">Te orientaremos sobre tus módulos, procesos estudiantiles, actividades de nivelación y uso de plataformas y aplicativos. ¡No faltes! </text>
+			<text position="justify">En AIEP Online adicionalmente contarás con el apoyo de estudiantes</text><text font="bold" position="justify">consejeros</text><text position="justify">, quienes te guiarán durante este periodo inicial.</text>
+			<br/>
+			<br/>
+			<table border="1" top-margin="1" columns="3" column-widths="1,10,1"  right-margin="1" left-margin="1">
+				<row>
+				<cell border="0"></cell>	
+					<cell border="1"><text font="bold" position="center">¡En AIEP estamos para apoyarte!</text>
+					<text position="center"> Si requieres ayuda u orientación, ingresa una solicitud a través de Intranet o preguntas a través de nuestro Asistente Virtual en esa misma plataforma. Para todo lo demás, tu punto de contacto será el equipo de la Dirección de Apoyo al Estudiante (DAE) de tu sede, ingresa al SAE Digital para ser atendido por un coordinador de acompañamiento del DAE.</text></cell>
+				<cell border="0"></cell>	
+				</row>
+			</table>
+			<br/>
+			<text position="center" font="bold">¡Bienvenid@ a AIEP, te esperamos!</text>
+			<br/>
+			<br/>
+			<br/>
+			<field src="new_footer.png" font="image" position="center"/>
+	</document>
+</x>
